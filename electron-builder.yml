@@ -107,12 +107,8 @@ asarUnpack:
   # sql.js WASM 文件 - 需要解压才能正常加载
   - "**/sql.js/dist/sql-wasm.wasm"
   # happy-coder 包 - daemon 命令需要从外部 Node.js 执行
-  # 完整解压 happy-coder 包,确保二进制文件和工具可用
-  - "node_modules/happy-coder/dist/**/*"
-  - "node_modules/happy-coder/bin/**/*"
-  - "node_modules/happy-coder/scripts/**/*"
-  - "node_modules/happy-coder/tools/**/*"
-  - "node_modules/happy-coder/package.json"
+  # 使用通配符确保整个包被解压
+  - "node_modules/happy-coder/**/*"
   # libsodium WASM 文件 - 加密功能需要
   - "node_modules/libsodium-wrappers/**/*"
   - "node_modules/libsodium/**/*"
