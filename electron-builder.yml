@@ -117,6 +117,7 @@ asarUnpack:
 # 发布配置 - 自动更新使用 GitHub Releases
 publish:
   provider: github
-  owner: imjszhang
-  repo: deepseek-cowork
+  owner: gass88wei
+  repo: DeepseekCowork
   releaseType: release
+
