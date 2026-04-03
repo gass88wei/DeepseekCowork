@@ -61,7 +61,7 @@
     "ws": "^8.14.0"
   },
   "devDependencies": {
-    "electron": "^40.0.0",
+    "electron": "^40.8.5",
     "electron-builder": "^26.4.0",
     "png-to-ico": "^2.1.8",
     "sharp": "^0.33.5"
